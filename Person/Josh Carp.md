@@ -1,7 +1,7 @@
 ---
 title: Josh Carp
 date: 2026-07-02
-updated: 2026-08-24
+updated: 2026-11-22
 tags: [person, civic-data, resident]
 ---
 
@@ -12,6 +12,10 @@ His transportation-related work includes the [[Topic/Traffic calming street-widt
 ## E-bike lending library
 
 - [Charlottesville E-bike Lending Library](https://www.ebikelibrarycville.org/): free e-bike loans for up to one week; the site identifies Carp as the operator. See [[Topic/E-bikes]].
+
+## Related discussions
+
+- [[Topic/Pedestrian and bicycle crash reviews]]
 
 ## Sources
 

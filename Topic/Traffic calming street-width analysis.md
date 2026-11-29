@@ -1,7 +1,7 @@
 ---
 title: Traffic calming street-width analysis
 date: 2026-07-02
-updated: 2026-09-27
+updated: 2026-11-22
 status: monitoring
 tags: [topic, transportation, traffic-calming, data-tool]
 ---
@@ -22,3 +22,7 @@ The tool carries its own caveat: the analysis may miss some streets that need ca
 
 - [[Process/MyCville public reports]]—a potential source of existing street concerns to compare with candidate locations.
 - [[Topic/Virginia Commuting Patterns dashboard]]
+
+## Related discussions
+
+- [[Topic/Pedestrian and bicycle crash reviews]]
