@@ -39,5 +39,6 @@ Pages whose currency the `updates`/`freshness` modes should re-check against the
 - Charlottesville Development Code — `Policy/Charlottesville Development Code.md`
 - West Main / Ridge intersection reconfiguration — `Project/West Main-Ridge intersection.md`
 - Park and ride lots — `Topic/Park and ride lots.md`
+- FY 2028–2032 Capital Improvement Program — `Topic/FY 2028-2032 Capital Improvement Program.md`
 
 When a new matter appears in the sources that isn't tracked here, propose adding both a page and a line to this list.

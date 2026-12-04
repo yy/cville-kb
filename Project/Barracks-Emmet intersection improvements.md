@@ -2,7 +2,7 @@
 title: Barracks-Emmet intersection improvements
 location: Barracks Road and Emmet Street
 date: 2026-08-24
-updated: 2026-08-24
+updated: 2026-12-01
 status: monitoring
 tags: [transportation, bike-ped, smart-scale, public-works]
 ---
@@ -19,6 +19,7 @@ tags: [transportation, bike-ped, smart-scale, public-works]
 - [2025 VDOT transportation update](https://www.vdot.virginia.gov/media/vdotvirginiagov/about/districts/2025-culpeper-district-transportation-update_acc.pdf): city eliminated the shared-use path because retaining walls and additional right of way exceeded available funding.
 - [August 2025 city update](https://www.charlottesville.gov/m/newsflash/Home/Detail/2259): six-foot sidewalk to Buckingham Road.
 - [2026 invitation for bids](https://procurement.opengov.com/portal/charlottesville/projects/221435): approximately 1,500 feet of five-foot sidewalk; procurement closed without a vendor because bids exceeded the project budget.
+- [December 8, 2026 Planning Commission CIP presentation (Slide 36)](https://charlottesvilleva.portal.civicclerk.com/event/2620/files/attachment/7993): listed as "Barracks Emmet Streetscape" (intersection improvements and sidewalk widening from the intersection up to Hilltop Road); IFB awarded to M&F Concrete, notice to proceed issued for December 14, 2026, substantial completion December 15, 2027, $9.1 million budget (VDOT funded).
 
 ## Tim Heaphy's documented role
 
@@ -28,3 +29,4 @@ tags: [transportation, bike-ped, smart-scale, public-works]
 ## Related
 
 - [[Project/Meadowbrook Flats]] covers the separate housing proposal at the Meadowbrook Shopping Center property.
+- [[Topic/FY 2028-2032 Capital Improvement Program]] summarizes the December 8, 2026 CIP presentation.
